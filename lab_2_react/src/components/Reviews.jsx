@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const VARIANT = 25 // номер варіанта (порядковий номер у журналі)
+const VARIANT = 20 // номер варіанта (порядковий номер у журналі)
 
 function Reviews() {
   const [comments, setComments] = useState([])
